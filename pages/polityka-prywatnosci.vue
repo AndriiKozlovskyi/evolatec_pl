@@ -45,12 +45,12 @@
         <div class="legal-card">
           <p class="font-bold text-on-surface mb-1">EvolaTec</p>
           <p class="text-sm text-on-surface-variant leading-relaxed">
-            Maksym Streltsov<br>
-            Desenißstraße 14, 22083 Hamburg, Germany<br>
+            Andrii Kozlovskyi<br>
+            Malopanewska 10a<br>
             Działalność nierejestrowana — brak NIP/VAT i REGON
           </p>
           <div class="flex flex-col gap-1.5 mt-3 pt-3 border-t border-outline-variant/20">
-            <a href="tel:+48789711631" class="inline-flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary transition-colors">
+            <a href="tel:+49 175 620 0862" class="inline-flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary transition-colors">
               <span class="material-symbols-outlined text-base">phone</span>+48 789 711 631
             </a>
             <a href="mailto:team@evolatec.pl" class="inline-flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary transition-colors">
