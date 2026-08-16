@@ -5,7 +5,7 @@
     <section class="bg-primary text-on-primary">
       <div class="max-w-3xl mx-auto px-gutter py-14 md:py-20 text-center">
         <div class="inline-flex w-14 h-14 rounded-2xl bg-white/10 items-center justify-center mb-5">
-          <span class="material-symbols-outlined text-[1.9rem]">shield_person</span>
+          <span translate="no" class="material-symbols-outlined text-[1.9rem]">shield_person</span>
         </div>
         <h1 class="font-display text-3xl md:text-4xl font-black mb-3">Polityka prywatności</h1>
         <p class="text-on-primary/70 max-w-lg mx-auto leading-relaxed">
@@ -50,11 +50,16 @@
             Działalność nierejestrowana — brak NIP/VAT i REGON
           </p>
           <div class="flex flex-col gap-1.5 mt-3 pt-3 border-t border-outline-variant/20">
+<<<<<<< HEAD
             <a href="tel:+49 175 620 0862" class="inline-flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary transition-colors">
               <span class="material-symbols-outlined text-base">phone</span>+48 789 711 631
+=======
+            <a href="tel:+48789711631" class="inline-flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary transition-colors">
+              <span translate="no" class="material-symbols-outlined text-base">phone</span>+48 789 711 631
+>>>>>>> 553d6b3 (google translation fixed)
             </a>
             <a href="mailto:team@evolatec.pl" class="inline-flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary transition-colors">
-              <span class="material-symbols-outlined text-base">mail</span>team@evolatec.pl
+              <span translate="no" class="material-symbols-outlined text-base">mail</span>team@evolatec.pl
             </a>
           </div>
         </div>
@@ -135,7 +140,7 @@
         <p class="legal-p">Zgodnie z art. 15–22 RODO przysługują Państwu następujące prawa w odniesieniu do przetwarzanych danych osobowych:</p>
         <div class="grid sm:grid-cols-2 gap-3 my-4">
           <div v-for="right in rights" :key="right.title" class="legal-card !mb-0 flex gap-3">
-            <span class="material-symbols-outlined text-primary text-xl shrink-0">{{ right.icon }}</span>
+            <span translate="no" class="material-symbols-outlined text-primary text-xl shrink-0">{{ right.icon }}</span>
             <div>
               <p class="font-bold text-on-surface text-sm">{{ right.title }} <span class="font-normal text-on-surface-variant/70">· {{ right.law }}</span></p>
               <p class="text-sm text-on-surface-variant leading-relaxed mt-0.5">{{ right.text }}</p>
@@ -145,7 +150,7 @@
 
         <h3 class="legal-h3">Prawo sprzeciwu (art. 21 RODO)</h3>
         <div class="legal-callout">
-          <span class="material-symbols-outlined text-primary text-xl shrink-0">gavel</span>
+          <span translate="no" class="material-symbols-outlined text-primary text-xl shrink-0">gavel</span>
           <p class="text-xs leading-relaxed text-on-surface-variant font-medium">
             JEŻELI PRZETWARZANIE DANYCH OSOBOWYCH ODBYWA SIĘ NA PODSTAWIE ART. 6 UST. 1 LIT. F RODO (PRAWNIE UZASADNIONY INTERES), MAJĄ PAŃSTWO PRAWO W DOWOLNYM MOMENCIE WNIEŚĆ SPRZECIW WOBEC PRZETWARZANIA DANYCH — Z PRZYCZYN ZWIĄZANYCH Z PAŃSTWA SZCZEGÓLNĄ SYTUACJĄ. ADMINISTRATOR ZAPRZESTANIE PRZETWARZANIA DANYCH, CHYBA ŻE WYKAŻE ISTNIENIE WAŻNYCH PRAWNIE UZASADNIONYCH PODSTAW DO PRZETWARZANIA, NADRZĘDNYCH WOBEC PAŃSTWA INTERESÓW, PRAW I WOLNOŚCI, LUB PODSTAW DO USTALENIA, DOCHODZENIA LUB OBRONY ROSZCZEŃ (ART. 21 UST. 1 RODO).
           </p>
@@ -168,7 +173,7 @@
 
         <!-- Contact callout -->
         <div class="mt-12 rounded-2xl bg-primary text-on-primary p-6 sm:p-8 text-center">
-          <span class="material-symbols-outlined text-3xl mb-2 block">support_agent</span>
+          <span translate="no" class="material-symbols-outlined text-3xl mb-2 block">support_agent</span>
           <h3 class="font-display text-xl font-bold mb-1">Pytania dotyczące ochrony danych?</h3>
           <p class="text-on-primary/70 text-sm mb-5 max-w-md mx-auto">
             W celu realizacji przysługujących Państwu praw lub w razie jakichkolwiek pytań — prosimy o kontakt.
@@ -177,7 +182,7 @@
             href="mailto:team@evolatec.pl"
             class="inline-flex items-center gap-2 bg-white text-primary font-bold text-sm rounded-full px-6 py-3 hover:bg-white/90 transition-colors"
           >
-            <span class="material-symbols-outlined text-base">mail</span>
+            <span translate="no" class="material-symbols-outlined text-base">mail</span>
             team@evolatec.pl
           </a>
         </div>

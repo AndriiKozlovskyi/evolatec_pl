@@ -17,15 +17,15 @@
           <!-- Direct contact -->
           <div class="mt-6 flex flex-col gap-2.5">
             <a :href="`mailto:${CONTACT.email}`" class="inline-flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary transition-colors">
-              <span class="material-symbols-outlined text-base">mail</span>
+              <span translate="no" class="material-symbols-outlined text-base">mail</span>
               {{ CONTACT.email }}
             </a>
             <a :href="CONTACT.phoneTel" class="inline-flex items-center gap-2 text-sm text-on-surface-variant hover:text-primary transition-colors">
-              <span class="material-symbols-outlined text-base">phone</span>
+              <span translate="no" class="material-symbols-outlined text-base">phone</span>
               {{ CONTACT.phone }}
             </a>
             <p class="inline-flex items-center gap-2 text-sm text-on-surface-variant">
-              <span class="material-symbols-outlined text-base">location_on</span>
+              <span translate="no" class="material-symbols-outlined text-base">location_on</span>
               {{ CONTACT.city }}
             </p>
           </div>

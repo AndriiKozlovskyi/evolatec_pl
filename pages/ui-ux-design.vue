@@ -354,7 +354,7 @@ const processSteps = [
 
               <div>
                 <span class="inline-flex items-center gap-2 rounded-full bg-primary/8 border border-primary/15 px-4 py-2 text-sm font-medium text-primary mb-6">
-                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">design_services</span>
+                  <span translate="no" class="material-symbols-outlined text-[18px]" aria-hidden="true">design_services</span>
                   Proces oparty na testach
                 </span>
 
@@ -384,7 +384,7 @@ const processSteps = [
                   class="flex items-center gap-3 bg-white rounded-xl border border-outline-variant/30 px-5 py-4 ambient-shadow"
                 >
                   <div class="w-9 h-9 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                    <span class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">{{ item.icon }}</span>
+                    <span translate="no" class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">{{ item.icon }}</span>
                   </div>
                   <span class="text-sm font-semibold text-on-surface leading-snug">{{ item.label }}</span>
                 </li>

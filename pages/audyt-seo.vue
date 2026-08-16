@@ -324,6 +324,7 @@ const pricingPlans = [
                 <p>Większość stron, które nie pojawiają się w Google, nie ma problemu z brakiem treści ani budżetem linków — mają problem z błędami technicznymi, których właściciel po prostu nie widzi. Core Web Vitals poniżej normy, zablokowane zasoby w robots.txt, brakujące canonical tagi, zduplikowane meta opisy — to rzeczy, które Google ocenia przed tym, zanim w ogóle przeczyta treść strony.</p>
                 <p>Audyt SEO w EvolaTec obejmuje osiem obszarów analizowanych łącznie, nie jako osobne punkty do odhaczenia. Raport jest dostarczany jako plik PDF gotowy do przekazania do agencji, freelancera lub własnego developera.</p>
               </div>
+<<<<<<< HEAD
             </div>
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" data-reveal="right">
               <div v-for="item in auditAreas" :key="item.title" class="bg-white rounded-2xl p-5 border border-outline-variant/20 shadow-sm flex flex-col gap-3">
@@ -333,6 +334,15 @@ const pricingPlans = [
                 <div>
                   <p class="font-semibold text-on-surface text-sm leading-snug">{{ item.title }}</p>
                   <p class="text-xs text-on-surface-variant mt-1 leading-relaxed line-clamp-3">{{ item.description }}</p>
+=======
+              <div class="space-y-3" data-reveal="right">
+                <div v-for="item in auditAreas" :key="item.title" class="flex gap-4 items-start bg-white rounded-xl border border-outline-variant/30 p-4 shadow-sm">
+                  <span translate="no" class="material-symbols-outlined text-primary text-[20px] flex-shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-semibold text-on-surface text-sm">{{ item.title }}</p>
+                    <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">{{ item.description }}</p>
+                  </div>
+>>>>>>> 553d6b3 (google translation fixed)
                 </div>
               </div>
             </div>
@@ -473,7 +483,7 @@ const pricingPlans = [
                 :key="problem"
                 class="flex gap-4 items-center glass-card p-4 rounded-xl border border-black/10"
               >
-                <span class="material-symbols-outlined text-xl flex-shrink-0" :class="problemColors[index % 4]">error</span>
+                <span translate="no" class="material-symbols-outlined text-xl flex-shrink-0" :class="problemColors[index % 4]">error</span>
                 <p class="font-body-md text-on-surface">{{ problem }}</p>
               </div>
             </div>

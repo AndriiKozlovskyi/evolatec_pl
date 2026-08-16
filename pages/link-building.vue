@@ -339,7 +339,7 @@ const relatedServices = [
               <div class="flex flex-col gap-3" data-reveal="right">
                 <div v-for="benefit in lbBenefits" :key="benefit.title" class="bg-white rounded-xl p-5 border border-outline-variant/20 flex items-start gap-4">
                   <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
-                    <span class="material-symbols-outlined text-primary text-lg" aria-hidden="true">{{ benefit.icon }}</span>
+                    <span translate="no" class="material-symbols-outlined text-primary text-lg" aria-hidden="true">{{ benefit.icon }}</span>
                   </div>
                   <div>
                     <p class="font-semibold text-on-surface text-sm">{{ benefit.title }}</p>
@@ -364,7 +364,7 @@ const relatedServices = [
               </div>
               <div class="space-y-4" data-reveal="right">
                 <div v-for="method in lbMethods" :key="method.title" class="bg-white rounded-xl p-5 border border-outline-variant/20 flex items-start gap-4">
-                  <span class="material-symbols-outlined text-primary text-lg flex-shrink-0 mt-0.5" aria-hidden="true">arrow_forward</span>
+                  <span translate="no" class="material-symbols-outlined text-primary text-lg flex-shrink-0 mt-0.5" aria-hidden="true">arrow_forward</span>
                   <div>
                     <p class="font-semibold text-on-surface text-sm">{{ method.title }}</p>
                     <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">{{ method.desc }}</p>

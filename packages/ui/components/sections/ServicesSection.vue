@@ -15,6 +15,7 @@
           class="group bg-white rounded-2xl p-7 shadow-sm border border-black/[0.06] transition-all duration-300 hover:shadow-md hover:-translate-y-1 flex flex-col"
           :class="variant === 'centered' ? 'items-center text-center' : ''"
         >
+<<<<<<< HEAD
           <div
             class="w-12 h-12 rounded-2xl flex items-center justify-center mb-5 flex-shrink-0 transition-transform duration-300 group-hover:scale-110"
             :class="service.iconBg ?? 'bg-primary/10'"
@@ -23,6 +24,10 @@
               class="material-symbols-outlined text-xl"
               :class="service.iconColor ?? 'text-primary'"
             >{{ service.icon }}</span>
+=======
+          <div class="w-11 h-11 rounded-xl bg-primary/80 flex items-center justify-center mb-5 flex-shrink-0 transition-all duration-300 group-hover:bg-primary/20 group-hover:scale-110">
+            <span translate="no" class="material-symbols-outlined text-xl text-white">{{ service.icon }}</span>
+>>>>>>> 553d6b3 (google translation fixed)
           </div>
           <h3 class="font-bold text-on-surface text-base mb-2 leading-snug">{{ service.title }}</h3>
           <p class="text-on-surface-variant text-sm leading-relaxed flex-1" :class="service.href ? 'mb-4' : ''">{{ service.description }}</p>
@@ -32,7 +37,11 @@
             :class="variant === 'centered' ? 'justify-center' : ''"
           >
             <span class="text-xs font-semibold">{{ learnMoreLabel }}</span>
+<<<<<<< HEAD
             <span class="material-symbols-outlined text-xs">arrow_forward</span>
+=======
+            <span translate="no" class="material-symbols-outlined text-xs group-hover:translate-x-0.5 transition-transform duration-200">arrow_forward</span>
+>>>>>>> 553d6b3 (google translation fixed)
           </div>
         </component>
       </div>

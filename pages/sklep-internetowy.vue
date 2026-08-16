@@ -257,7 +257,7 @@ const processSteps = [
             <div class="grid lg:grid-cols-2 gap-stack-lg items-center">
               <div data-reveal="left">
                 <span class="inline-flex items-center gap-2 rounded-full bg-primary/8 border border-primary/15 px-4 py-2 text-sm font-medium text-primary mb-6">
-                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_cart</span>
+                  <span translate="no" class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_cart</span>
                   Sprzedaż, nie tylko ruch
                 </span>
                 <h2 id="section-why" class="font-display text-3xl sm:text-4xl font-black text-on-surface leading-tight mb-6">
@@ -295,7 +295,7 @@ const processSteps = [
               </div>
               <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3" data-reveal="right">
                 <li v-for="(item, i) in includedItems" :key="item.label" :data-reveal="'scale'" :data-delay="String(i + 1)" class="group flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl px-5 py-4 hover:bg-white/18 hover:-translate-y-0.5 transition-all duration-200">
-                  <div class="w-9 h-9 rounded-lg bg-white/15 group-hover:bg-white/25 flex items-center justify-center flex-shrink-0 transition-colors"><span class="material-symbols-outlined text-on-primary text-[18px]" aria-hidden="true">{{ item.icon }}</span></div>
+                  <div class="w-9 h-9 rounded-lg bg-white/15 group-hover:bg-white/25 flex items-center justify-center flex-shrink-0 transition-colors"><span translate="no" class="material-symbols-outlined text-on-primary text-[18px]" aria-hidden="true">{{ item.icon }}</span></div>
                   <span class="text-sm font-semibold text-on-primary leading-snug">{{ item.label }}</span>
                 </li>
               </ul>
@@ -333,6 +333,7 @@ const processSteps = [
               <div class="absolute inset-0 bg-gray-950/70"></div>
               <div class="relative px-8 sm:px-12 py-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-8">
                 <div>
+<<<<<<< HEAD
                   <p class="text-white/50 text-xs font-semibold uppercase tracking-[0.2em] mb-3">Sklep internetowy</p>
                   <p class="font-display text-5xl sm:text-6xl font-black text-white leading-none">od 12 600 zł <span class="text-2xl font-semibold text-white/50">netto</span></p>
                 </div>
@@ -355,6 +356,13 @@ const processSteps = [
                       <p class="text-sm text-cyan-300/80 font-medium">zapisane w umowie</p>
                     </div>
                   </div>
+=======
+                  <p class="font-bold text-on-surface text-sm">{{ row.service }}</p>
+                  <p class="text-xs text-on-surface-variant mt-0.5 flex items-center gap-1">
+                    <span translate="no" class="material-symbols-outlined text-sm" aria-hidden="true">schedule</span>
+                    {{ row.delivery }}
+                  </p>
+>>>>>>> 553d6b3 (google translation fixed)
                 </div>
               </div>
             </div>

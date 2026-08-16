@@ -21,7 +21,7 @@
           highlight ? 'bg-white/20 text-white' : 'bg-primary/8 text-primary',
         ]"
       >
-        <span class="material-symbols-outlined text-[14px]">workspace_premium</span>
+        <span translate="no" class="material-symbols-outlined text-[14px]">workspace_premium</span>
         {{ badge }}
       </span>
 
@@ -46,7 +46,7 @@
           :key="index"
           class="flex items-start gap-3 text-sm"
         >
-          <span :class="['material-symbols-outlined text-base flex-shrink-0 mt-0.5', highlight ? 'text-white' : 'text-primary']">check_circle</span>
+          <span translate="no" :class="['material-symbols-outlined text-base flex-shrink-0 mt-0.5', highlight ? 'text-white' : 'text-primary']">check_circle</span>
           <span :class="highlight ? 'text-white/95' : 'text-on-surface'">{{ feature }}</span>
         </li>
       </ul>

@@ -313,7 +313,7 @@ const processSteps = [
 
               <div>
                 <span class="inline-flex items-center gap-2 rounded-full bg-primary/8 border border-primary/15 px-4 py-2 text-sm font-medium text-primary mb-6">
-                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+                  <span translate="no" class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
                   Bez ukrytych pozycji
                 </span>
 
@@ -343,7 +343,7 @@ const processSteps = [
                   class="flex items-center gap-3 bg-white rounded-xl border border-outline-variant/30 px-5 py-4 ambient-shadow"
                 >
                   <div class="w-9 h-9 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
-                    <span class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">{{ item.icon }}</span>
+                    <span translate="no" class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">{{ item.icon }}</span>
                   </div>
                   <span class="text-sm font-semibold text-on-surface leading-snug">{{ item.label }}</span>
                 </li>
@@ -383,6 +383,7 @@ const processSteps = [
               <div class="absolute inset-0 bg-gray-950/70"></div>
               <div class="relative px-8 sm:px-12 py-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-8">
                 <div>
+<<<<<<< HEAD
                   <p class="text-white/50 text-xs font-semibold uppercase tracking-[0.2em] mb-3">Strona firmowa</p>
                   <p class="font-display text-5xl sm:text-6xl font-black text-white leading-none">od 6 300 zł <span class="text-2xl font-semibold text-white/50">netto</span></p>
                 </div>
@@ -405,6 +406,13 @@ const processSteps = [
                       <p class="text-sm text-cyan-300/80 font-medium">zapisane w umowie</p>
                     </div>
                   </div>
+=======
+                  <p class="font-bold text-on-surface">{{ row.service }}</p>
+                  <p class="text-xs text-on-surface-variant mt-0.5 flex items-center gap-1">
+                    <span translate="no" class="material-symbols-outlined text-sm" aria-hidden="true">schedule</span>
+                    {{ row.delivery }}
+                  </p>
+>>>>>>> 553d6b3 (google translation fixed)
                 </div>
               </div>
             </div>

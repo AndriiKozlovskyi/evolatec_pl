@@ -41,9 +41,9 @@
               v-if="isLinkActive(link)"
               class="absolute bottom-0 left-3 right-3 h-0.5 bg-primary rounded-full"
             />
-            <span class="material-symbols-outlined text-sm leading-none">{{ link.icon }}</span>
+            <span translate="no" class="material-symbols-outlined text-sm leading-none">{{ link.icon }}</span>
             <span class="hidden lg:inline text-[0.6rem]">{{ link.label }}</span>
-            <span v-if="link.submenu" class="material-symbols-outlined text-base group-hover:rotate-180 transition-transform duration-300">
+            <span translate="no" v-if="link.submenu" class="material-symbols-outlined text-base group-hover:rotate-180 transition-transform duration-300">
               expand_more
             </span>
           </a>
@@ -123,7 +123,7 @@
                 @click="mobileMenuOpen = false"
                 class="flex items-center gap-4 px-4 py-3 flex-1 touch-target"
               >
-                <span class="material-symbols-outlined text-xl flex-shrink-0">{{ link.icon }}</span>
+                <span translate="no" class="material-symbols-outlined text-xl flex-shrink-0">{{ link.icon }}</span>
                 <span>{{ link.label }}</span>
               </a>
               <button
@@ -131,7 +131,7 @@
                 class="px-4 py-3 touch-target flex-shrink-0"
                 :aria-label="`${link.label} podmenu ${expandedMenus.includes(link.id) ? 'zwiń' : 'rozwiń'}`"
               >
-                <span
+                <span translate="no"
                   class="material-symbols-outlined text-lg transition-transform duration-300"
                   :class="{ 'rotate-180': expandedMenus.includes(link.id) }"
                 >
@@ -150,7 +150,7 @@
                   : 'text-on-surface hover:bg-primary/10 hover:text-primary',
               ]"
             >
-              <span class="material-symbols-outlined text-xl flex-shrink-0">{{ link.icon }}</span>
+              <span translate="no" class="material-symbols-outlined text-xl flex-shrink-0">{{ link.icon }}</span>
               <span>{{ link.label }}</span>
             </a>
 
@@ -185,7 +185,7 @@
           <div>
             <a href="/kontakt" @click="mobileMenuOpen = false" class="block">
               <BaseButton variant="primary" size="lg" class="w-full">
-                <span class="material-symbols-outlined text-lg">rocket_launch</span>
+                <span translate="no" class="material-symbols-outlined text-lg">rocket_launch</span>
                 Wyceń projekt
               </BaseButton>
             </a>

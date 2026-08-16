@@ -271,7 +271,7 @@ const processSteps = [
 
               <div data-reveal="left">
                 <span class="inline-flex items-center gap-2 rounded-full bg-primary/8 border border-primary/15 px-4 py-2 text-sm font-medium text-primary mb-6">
-                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">ads_click</span>
+                  <span translate="no" class="material-symbols-outlined text-[18px]" aria-hidden="true">ads_click</span>
                   Konwersja, nie tylko ruch
                 </span>
                 <h2 id="section-problem" class="font-display text-3xl sm:text-4xl font-black text-on-surface leading-tight mb-6">
@@ -342,7 +342,7 @@ const processSteps = [
                   class="group flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl px-5 py-4 hover:bg-white/18 hover:-translate-y-0.5 transition-all duration-200"
                 >
                   <div class="w-9 h-9 rounded-lg bg-white/15 group-hover:bg-white/25 flex items-center justify-center flex-shrink-0 transition-colors duration-200">
-                    <span class="material-symbols-outlined text-on-primary text-[18px]" aria-hidden="true">{{ item.icon }}</span>
+                    <span translate="no" class="material-symbols-outlined text-on-primary text-[18px]" aria-hidden="true">{{ item.icon }}</span>
                   </div>
                   <span class="text-sm font-semibold text-on-primary leading-snug">{{ item.label }}</span>
                 </li>
