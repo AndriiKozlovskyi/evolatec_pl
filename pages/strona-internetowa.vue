@@ -253,7 +253,7 @@ const processSteps = [
       :stats="heroStats"
     />
 
-    <main id="main-content">
+    <div id="main-content">
 
       <!-- Breadcrumb -->
 
@@ -383,14 +383,13 @@ const processSteps = [
               <div class="absolute inset-0 bg-gray-950/70"></div>
               <div class="relative px-8 sm:px-12 py-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-8">
                 <div>
-<<<<<<< HEAD
                   <p class="text-white/50 text-xs font-semibold uppercase tracking-[0.2em] mb-3">Strona firmowa</p>
                   <p class="font-display text-5xl sm:text-6xl font-black text-white leading-none">od 6 300 zł <span class="text-2xl font-semibold text-white/50">netto</span></p>
                 </div>
                 <div class="flex flex-col xs:flex-row gap-8 sm:gap-12">
                   <div class="flex items-center gap-4">
                     <div class="w-14 h-14 rounded-2xl bg-cyan-400/20 flex items-center justify-center flex-shrink-0">
-                      <span class="material-symbols-outlined text-cyan-300 text-[28px]" aria-hidden="true">flash_on</span>
+                      <span translate="no" class="material-symbols-outlined text-cyan-300 text-[28px]" aria-hidden="true">flash_on</span>
                     </div>
                     <div>
                       <p class="font-black text-white text-xl leading-tight">od 7 dni</p>
@@ -399,20 +398,13 @@ const processSteps = [
                   </div>
                   <div class="flex items-center gap-4">
                     <div class="w-14 h-14 rounded-2xl bg-cyan-400/20 flex items-center justify-center flex-shrink-0">
-                      <span class="material-symbols-outlined text-cyan-300 text-[28px]" aria-hidden="true">gavel</span>
+                      <span translate="no" class="material-symbols-outlined text-cyan-300 text-[28px]" aria-hidden="true">gavel</span>
                     </div>
                     <div>
                       <p class="font-black text-white text-xl leading-tight">Cena i termin</p>
                       <p class="text-sm text-cyan-300/80 font-medium">zapisane w umowie</p>
                     </div>
                   </div>
-=======
-                  <p class="font-bold text-on-surface">{{ row.service }}</p>
-                  <p class="text-xs text-on-surface-variant mt-0.5 flex items-center gap-1">
-                    <span translate="no" class="material-symbols-outlined text-sm" aria-hidden="true">schedule</span>
-                    {{ row.delivery }}
-                  </p>
->>>>>>> 553d6b3 (google translation fixed)
                 </div>
               </div>
             </div>
@@ -593,7 +585,7 @@ const processSteps = [
         />
 
       </article>
-    </main>
+    </div>
 
     <!-- ── CTA ───────────────────────────────────────────────────────────── -->
     <CTASection

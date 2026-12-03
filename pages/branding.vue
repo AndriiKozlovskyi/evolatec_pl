@@ -333,7 +333,7 @@ const relatedServices = [
       :stats="heroStats"
     />
 
-    <main id="main-content">
+    <div id="main-content">
       <article>
 
         <!-- ── Intro ─────────────────────────────────────────────────────── -->
@@ -404,7 +404,7 @@ const relatedServices = [
         />
 
       </article>
-    </main>
+    </div>
 
     <!-- ── CTA ───────────────────────────────────────────────────────────── -->
     <CTASection

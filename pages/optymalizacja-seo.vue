@@ -291,8 +291,8 @@ const relatedServices = [
   },
   {
     icon: 'hub',
-    title: 'SEO + Linkbuilding',
-    description: 'Pełna obsługa on-page, content SEO i regularne pozyskiwanie linków z tematycznych domen.',
+    title: 'Link Building',
+    description: 'Regularne pozyskiwanie linków z tematycznych domen.',
     price: 'od 420 zł netto',
     href: '/link-building',
   },
@@ -315,7 +315,7 @@ const relatedServices = [
       :stats="heroStats"
     />
 
-    <main id="main-content">
+    <div id="main-content">
 
       <article>
 
@@ -471,7 +471,7 @@ const relatedServices = [
         />
 
       </article>
-    </main>
+    </div>
 
     <!-- ── CTA ───────────────────────────────────────────────────────────── -->
     <CTASection

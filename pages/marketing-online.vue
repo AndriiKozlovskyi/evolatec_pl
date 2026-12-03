@@ -403,7 +403,7 @@ const relatedServices = [
       :stats="heroStats"
     />
 
-    <main id="main-content">
+    <div id="main-content">
       <article>
 
         <!-- ── Intro Section ──────────────────────────────────────────────── -->
@@ -477,13 +477,8 @@ const relatedServices = [
                   :key="item.label"
                   class="flex flex-col items-center justify-center gap-2 text-center bg-surface rounded-xl p-4 border border-outline-variant/20"
                 >
-<<<<<<< HEAD
-                  <span
-                    class="material-symbols-outlined text-xl"
-=======
                   <span translate="no"
                     class="material-symbols-outlined text-xl flex-shrink-0"
->>>>>>> 553d6b3 (google translation fixed)
                     :class="consultingColors[index % consultingColors.length]"
                   >{{ item.icon }}</span>
                   <span class="font-body-md text-on-surface text-sm font-medium">{{ item.label }}</span>
@@ -566,7 +561,7 @@ const relatedServices = [
         />
 
       </article>
-    </main>
+    </div>
 
     <!-- ── CTA ───────────────────────────────────────────────────────────── -->
     <CTASection

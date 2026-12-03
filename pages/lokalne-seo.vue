@@ -291,7 +291,7 @@ const relatedServices = [
   {
     icon: 'trending_up',
     title: 'Pozycjonowanie SEO',
-    description: 'Pełna obsługa SEO z audytem technicznym, optymalizacją on-page i link buildingiem — gdy Twoi klienci są w całej Polsce.',
+    description: 'Optymalizacja on-page i techniczne SEO od 1 260 zł netto miesięcznie. Pakiet z link buildingiem od 2 100 zł netto miesięcznie.',
     price: 'od 1 260 zł netto',
     href: '/seo',
   },
@@ -328,7 +328,7 @@ const relatedServices = [
       :stats="heroStats"
     />
 
-    <main id="main-content">
+    <div id="main-content">
 
       <article>
 
@@ -364,7 +364,6 @@ const relatedServices = [
         <!-- ── Co obejmuje usługa pozycjonowania lokalnego ────────────────── -->
         <section aria-labelledby="section-co-obejmuje-lokalne" class="py-section-padding bg-surface-container-low">
           <div class="max-w-container-max mx-auto px-gutter">
-<<<<<<< HEAD
             <div data-reveal="left" class="mb-10">
               <h2 id="section-co-obejmuje-lokalne" class="font-display text-3xl sm:text-4xl font-black text-on-surface leading-tight mb-6">
                 Co obejmuje usługa pozycjonowania lokalnego
@@ -373,26 +372,10 @@ const relatedServices = [
             </div>
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4" data-reveal="right">
               <div v-for="item in localSeoScope" :key="item.title" class="bg-white rounded-xl p-5 border border-outline-variant/20 flex items-start gap-4">
-                <span class="material-symbols-outlined text-primary text-lg flex-shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                <span translate="no" class="material-symbols-outlined text-primary text-lg flex-shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
                 <div>
                   <p class="font-semibold text-on-surface text-sm">{{ item.title }}</p>
                   <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">{{ item.desc }}</p>
-=======
-            <div class="grid lg:grid-cols-2 gap-16 items-start">
-              <div data-reveal="left">
-                <h2 id="section-co-obejmuje-lokalne" class="font-display text-3xl sm:text-4xl font-black text-on-surface leading-tight mb-6">
-                  Co obejmuje usługa pozycjonowania lokalnego
-                </h2>
-                <p class="text-on-surface-variant leading-relaxed">Lokalne pozycjonowanie to nie tylko wizytówka Google Maps. To skoordynowany zestaw działań, który obejmuje każdy punkt styku między firmą a lokalnym wyszukiwaniem:</p>
-              </div>
-              <div class="space-y-4" data-reveal="right">
-                <div v-for="item in localSeoScope" :key="item.title" class="bg-white rounded-xl p-5 border border-outline-variant/20 flex items-start gap-4">
-                  <span translate="no" class="material-symbols-outlined text-primary text-lg flex-shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
-                  <div>
-                    <p class="font-semibold text-on-surface text-sm">{{ item.title }}</p>
-                    <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">{{ item.desc }}</p>
-                  </div>
->>>>>>> 553d6b3 (google translation fixed)
                 </div>
               </div>
             </div>
@@ -580,7 +563,7 @@ const relatedServices = [
         />
 
       </article>
-    </main>
+    </div>
 
     <!-- ── CTA ───────────────────────────────────────────────────────────── -->
     <CTASection

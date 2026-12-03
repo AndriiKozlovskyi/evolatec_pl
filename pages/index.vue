@@ -515,7 +515,7 @@ const fullServiceCategories = [
       :stats="heroStats"
     />
 
-    <main id="main-content">
+    <div id="main-content">
       <nav aria-label="breadcrumb" class="sr-only">
         <ol><li aria-current="page">Strona główna</li></ol>
       </nav>
@@ -1054,7 +1054,6 @@ const fullServiceCategories = [
                 </NuxtLink>
               </div>
 
-<<<<<<< HEAD
               <!-- Right: image -->
               <div class="relative flex items-center justify-center" data-reveal="right">
                 <div class="relative w-full">
@@ -1068,24 +1067,6 @@ const fullServiceCategories = [
                     loading="lazy"
                   />
                 </div>
-=======
-              <!-- Right: SEO services grid -->
-              <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3 gap-3" data-reveal="right">
-                <NuxtLink
-                  v-for="svc in seoServices"
-                  :key="svc.title"
-                  :to="svc.href"
-                  class="group flex flex-col gap-3 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-primary/40 rounded-xl p-4 transition-all duration-200 hover:-translate-y-0.5"
-                >
-                  <div class="w-9 h-9 rounded-lg bg-dark-inverse group-hover:bg-primary/35 flex items-center justify-center transition-colors duration-200">
-                    <span translate="no" class="material-symbols-outlined text-white text-[18px]" aria-hidden="true">{{ svc.icon }}</span>
-                  </div>
-                  <div>
-                    <p class="text-sm font-bold text-white leading-snug mb-1">{{ svc.title }}</p>
-                    <p class="text-xs text-white/50 leading-snug">{{ svc.desc }}</p>
-                  </div>
-                </NuxtLink>
->>>>>>> 553d6b3 (google translation fixed)
               </div>
 
             </div>
@@ -1268,7 +1249,7 @@ const fullServiceCategories = [
         />
 
       </article>
-    </main>
+    </div>
 
     <!-- ══ 12. CTA — dark branded ════════════════════════════════════════════ -->
     <CTASection

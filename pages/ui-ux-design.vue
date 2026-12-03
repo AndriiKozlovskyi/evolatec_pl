@@ -294,7 +294,7 @@ const processSteps = [
       :stats="heroStats"
     />
 
-    <main id="main-content">
+    <div id="main-content">
 
       <!-- Breadcrumb -->
 
@@ -501,7 +501,7 @@ const processSteps = [
         />
 
       </article>
-    </main>
+    </div>
 
     <!-- ── CTA ───────────────────────────────────────────────────────────── -->
     <CTASection

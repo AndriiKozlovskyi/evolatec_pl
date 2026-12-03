@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     question: 'Ile kosztuje pozycjonowanie SEO miesięcznie?',
-    answer: 'Pozycjonowanie SEO kosztuje od 1 680 zł netto miesięcznie za Local SEO. SEO z link buildingiem kosztuje od 420 zł netto miesięcznie — w tej kwocie zawarte są pozyskiwanie linków zewnętrznych, optymalizacja on-page i raportowanie. Cena jest stała i ustalana przed startem, bez zmian w trakcie kampanii.',
+    answer: 'Pozycjonowanie SEO kosztuje od 1 680 zł netto miesięcznie za Local SEO. Sam link building kosztuje od 420 zł netto miesięcznie. Pełna obsługa SEO z link buildingiem kosztuje od 2 100 zł netto miesięcznie — w tej kwocie zawarte są pozyskiwanie linków zewnętrznych, optymalizacja on-page i raportowanie. Cena jest stała i ustalana przed startem, bez zmian w trakcie kampanii.',
   },
   {
     question: 'Jak sprawić żeby firma pojawiała się w ChatGPT i Gemini?',
@@ -281,7 +281,7 @@ const relatedServices = [
   {
     icon: 'manage_search',
     title: 'Pozycjonowanie SEO',
-    description: 'Pełna obsługa SEO z audytem technicznym, optymalizacją on-page i link buildingiem w jednym pakiecie.',
+    description: 'Optymalizacja on-page i techniczne SEO od 1 260 zł netto miesięcznie. Pakiet z link buildingiem od 2 100 zł netto miesięcznie.',
     price: 'od 1 260 zł netto',
     href: '/seo',
   },
@@ -318,7 +318,7 @@ const relatedServices = [
       :stats="heroStats"
     />
 
-    <main id="main-content">
+    <div id="main-content">
 
       <article>
 
@@ -445,7 +445,7 @@ const relatedServices = [
                   Ile kosztuje link building — cennik i co zawiera abonament
                 </h2>
                 <div class="space-y-4 text-on-surface-variant leading-relaxed">
-                  <p>SEO z link buildingiem kosztuje od 420 zł netto miesięcznie. W tej kwocie zawarte jest pozyskiwanie linków zewnętrznych, bieżąca optymalizacja on-page i miesięczny raport z wynikami. Budżet link buildingowy nie jest rozliczany oddzielnie — cena jest stała i ustalana przed startem kampanii.</p>
+                  <p>Sam link building kosztuje od 420 zł netto miesięcznie. Pełna obsługa SEO z link buildingiem kosztuje od 2 100 zł netto miesięcznie. W tej kwocie zawarte jest pozyskiwanie linków zewnętrznych, bieżąca optymalizacja on-page i miesięczny raport z wynikami. Budżet link buildingowy nie jest rozliczany oddzielnie — cena jest stała i ustalana przed startem kampanii.</p>
                   <p>W każdym miesiącu pozyskujemy od 3 do 8 linków zewnętrznych, w zależności od branży i konkurencyjności fraz docelowych. Koncentrujemy się na domenach z Domain Rating powyżej 30 i tematyczną spójnością z Twoją działalnością — nie na wolumenie. Dziesięć słabych linków wyrządza więcej szkody niż trzy mocne.</p>
                   <p>Kampania link buildingowa wymaga minimum 3 miesięcy, żeby efekty były mierzalne w Google Search Console. Pierwsze zmiany w widoczności fraz zazwyczaj pojawiają się po 6–8 tygodniach od pierwszych pozyskanych linków.</p>
                 </div>
@@ -537,7 +537,7 @@ const relatedServices = [
         />
 
       </article>
-    </main>
+    </div>
 
     <!-- ── CTA ───────────────────────────────────────────────────────────── -->
     <CTASection

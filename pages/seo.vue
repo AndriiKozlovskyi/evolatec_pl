@@ -4,9 +4,9 @@
 
 useSeoMeta({
   title: 'Pozycjonowanie Stron Internetowych w Google | EvolaTec',
-  description: 'Pozycjonowanie stron w Google od 1 260 zł netto/mies. SEO Audit jednorazowo 420 zł. Obejmuje audyt techniczny, on-page SEO i linkbuilding.',
+  description: 'Optymalizacja SEO od 1 260 zł netto/mies., pełna obsługa z linkbuildingiem od 2 100 zł netto/mies. Jednorazowy audyt SEO za 420 zł netto.',
   ogTitle: 'Pozycjonowanie Stron Internetowych w Google | EvolaTec',
-  ogDescription: 'Pozycjonowanie stron w Google od 1 260 zł netto/mies. SEO Audit jednorazowo 420 zł. Obejmuje audyt techniczny, on-page SEO i linkbuilding.',
+  ogDescription: 'Optymalizacja SEO od 1 260 zł netto/mies., pełna obsługa z linkbuildingiem od 2 100 zł netto/mies. Jednorazowy audyt SEO za 420 zł netto.',
   ogType: 'website',
   ogUrl: 'https://evolatec.pl/seo',
   ogImage: 'https://evolatec.pl/og-image.webp',
@@ -26,7 +26,7 @@ const faqData = [
   },
   {
     question: 'Ile kosztuje pozycjonowanie SEO miesięcznie?',
-    answer: 'Pozycjonowanie SEO kosztuje od 1 680 zł netto miesięcznie za pakiet Local SEO dla jednej lokalizacji. Pełna obsługa SEO z linkbuildingiem kosztuje od 420 zł netto miesięcznie. Jednorazowy audyt SEO kosztuje 420 zł netto i jest dostępny bez podpisywania umowy miesięcznej.',
+    answer: 'Optymalizacja SEO kosztuje od 1 260 zł netto miesięcznie. Lokalne SEO kosztuje od 1 680 zł netto miesięcznie dla jednej lokalizacji. Pełna obsługa SEO z linkbuildingiem kosztuje od 2 100 zł netto miesięcznie. Jednorazowy audyt SEO kosztuje 420 zł netto i jest dostępny bez podpisywania umowy miesięcznej.',
   },
   {
     question: 'Czym różni się SEO od Google Ads?',
@@ -75,7 +75,7 @@ const mainSchema = {
       '@id': 'https://evolatec.pl/seo#webpage',
       url: 'https://evolatec.pl/seo',
       name: 'Pozycjonowanie Stron Internetowych w Google | EvolaTec',
-      description: 'Pozycjonowanie stron w Google od 1 260 zł netto/mies. SEO Audit jednorazowo 420 zł. Obejmuje audyt techniczny, on-page SEO i linkbuilding.',
+      description: 'Optymalizacja SEO od 1 260 zł netto/mies., pełna obsługa z linkbuildingiem od 2 100 zł netto/mies. Jednorazowy audyt SEO za 420 zł netto.',
       isPartOf: { '@id': 'https://evolatec.pl/#website' },
       about: { '@id': 'https://evolatec.pl/#organization' },
       inLanguage: 'pl-PL',
@@ -97,7 +97,7 @@ const mainSchema = {
       '@type': 'Service',
       '@id': 'https://evolatec.pl/seo#service',
       name: 'Pozycjonowanie stron internetowych',
-      description: 'Pozycjonowanie stron w Google: audyt techniczny, optymalizacja on-page, linkbuilding i miesięczne raportowanie. Widoczność organiczna — od 1 260 zł netto miesięcznie.',
+      description: 'Optymalizacja on-page i techniczne SEO od 1 260 zł netto miesięcznie. Pełna obsługa z linkbuildingiem i raportowaniem od 2 100 zł netto miesięcznie.',
       url: 'https://evolatec.pl/seo',
       serviceType: 'Search Engine Optimization',
       provider: { '@id': 'https://evolatec.pl/#organization' },
@@ -143,7 +143,7 @@ const mainSchema = {
             name: 'SEO + Linkbuilding',
             description: 'Pełna obsługa SEO on-page i content z regularnym pozyskiwaniem linków zewnętrznych.',
             url: 'https://evolatec.pl/link-building',
-            offers: { '@type': 'Offer', priceSpecification: { '@type': 'PriceSpecification', minPrice: '420', priceCurrency: 'PLN', unitText: 'miesięcznie' } },
+            offers: { '@type': 'Offer', priceSpecification: { '@type': 'PriceSpecification', minPrice: '2100', priceCurrency: 'PLN', unitText: 'miesięcznie' } },
           },
         },
       ],
@@ -260,8 +260,8 @@ const pricingItems = [
     icon: 'location_on',
   },
   {
-    name: 'Link Building',
-    price: 'od 420 zł netto',
+    name: 'SEO + Linkbuilding',
+    price: 'od 2 100 zł netto',
     billing: 'miesięcznie',
     description: 'Pełna obsługa on-page i content SEO z regularnym pozyskiwaniem linków z tematycznych domen zewnętrznych.',
     href: '/link-building',
@@ -323,7 +323,7 @@ const relatedServices = [
 const introParagraphs = [
   'Większość firm płaci agencji SEO od 3 do 12 miesięcy, zanim zorientuje się, że nie dostaje nic poza comiesięcznym raportem z wykresem. Praca, która faktycznie podnosi pozycję, to kilka konkretnych czynności — i warto wiedzieć, czego wymagać.',
   'W każdym projekcie zaczynamy od audytu technicznego: Core Web Vitals, dane strukturalne Schema.org, canonicale i błędy crawlowania. <strong class="text-on-surface">SEO techniczne jest wbudowane w kod strony — nie zależy od wtyczek ani zewnętrznych narzędzi.</strong>',
-  'Linkbuilding — pozyskiwanie linków z zewnętrznych domen — jest dostępny w pakiecie SEO + Linkbuilding od <strong class="text-on-surface">420 zł netto miesięcznie</strong>. Każdy miesiąc kończy się raportem z rankingami konkretnych fraz i listą wykonanych działań.',
+  'Linkbuilding — pozyskiwanie linków z zewnętrznych domen — jest dostępny w pakiecie SEO + Linkbuilding od <strong class="text-on-surface">2 100 zł netto miesięcznie</strong>. Każdy miesiąc kończy się raportem z rankingami konkretnych fraz i listą wykonanych działań.',
 ]
 
 const introUsps = [
@@ -358,7 +358,7 @@ const seoFeatures = [
     <HeroSection
       badge="Pozycjonowanie SEO — Polska"
       title="Skuteczne pozycjonowanie stron internetowych – więcej klientów z Google"
-      description="Audyt techniczny, on-page SEO, linkbuilding i GEO optymalizacja pod AI — wszystko w jednym pakiecie. Pierwsze efekty po 3–6 miesiącach."
+      description="Optymalizacja on-page i techniczne SEO. Pełna obsługa obejmuje także linkbuilding i optymalizację GEO. Pierwsze efekty po 3–6 miesiącach."
       primaryCTA="Uzyskaj bezpłatną wycenę"
       secondaryCTA="Zobacz cennik"
       primary-href="/kontakt"
@@ -366,7 +366,7 @@ const seoFeatures = [
       :stats="heroStats"
     />
 
-    <main id="main-content">
+    <div id="main-content">
 
       <article>
 
@@ -429,7 +429,7 @@ const seoFeatures = [
         />
 
       </article>
-    </main>
+    </div>
 
     <!-- ── CTA ───────────────────────────────────────────────────────────── -->
     <CTASection

@@ -323,7 +323,7 @@ const relatedServices = [
       :stats="heroStats"
     />
 
-    <main id="main-content">
+    <div id="main-content">
 
       <article>
 
@@ -354,7 +354,6 @@ const relatedServices = [
         <!-- ── GEO optymalizacja — 6 sygnałów ────────────────────────────────── -->
         <section aria-labelledby="section-geo-jak" class="py-section-padding bg-surface-container-low">
           <div class="max-w-container-max mx-auto px-gutter">
-<<<<<<< HEAD
             <div data-reveal="left" class="mb-10">
               <h2 id="section-geo-jak" class="font-display text-3xl sm:text-4xl font-black text-on-surface leading-tight mb-6">
                 GEO optymalizacja – jak sprawić, żeby firma pojawiała się w ChatGPT i Gemini
@@ -365,28 +364,11 @@ const relatedServices = [
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4" data-reveal="right">
               <div v-for="signal in geoSignals" :key="signal.title" class="bg-white rounded-2xl p-5 border border-outline-variant/20 shadow-sm flex flex-col gap-3">
                 <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
-                  <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">{{ signal.icon }}</span>
+                  <span translate="no" class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">{{ signal.icon }}</span>
                 </div>
                 <div>
                   <p class="font-semibold text-on-surface text-sm leading-snug">{{ signal.title }}</p>
                   <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">{{ signal.desc }}</p>
-=======
-            <div class="grid lg:grid-cols-2 gap-16 items-start">
-              <div data-reveal="left">
-                <h2 id="section-geo-jak" class="font-display text-3xl sm:text-4xl font-black text-on-surface leading-tight mb-6">
-                  GEO optymalizacja – jak sprawić, żeby firma pojawiała się w ChatGPT i Gemini
-                </h2>
-                <p class="text-on-surface-variant leading-relaxed mb-6">Modele językowe nie rankingują stron tak jak PageRank. Oceniają, czy strona jest wiarygodnym, autorytywnym źródłem odpowiedzi na konkretne pytanie. Na podstawie analizy publicznych wytycznych i obserwacji zachowań LLM-ów wyróżniamy sześć sygnałów o największym wpływie na cytowanie:</p>
-                <p class="text-sm font-semibold text-primary">GEO optymalizacja — widoczność w ChatGPT, Gemini i Perplexity — jest w cenie każdego projektu realizowanego przez EvolaTec.</p>
-              </div>
-              <div class="space-y-4" data-reveal="right">
-                <div v-for="signal in geoSignals" :key="signal.title" class="bg-white rounded-xl p-5 border border-outline-variant/20 flex items-start gap-4">
-                  <span translate="no" class="material-symbols-outlined text-primary text-lg flex-shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
-                  <div>
-                    <p class="font-semibold text-on-surface text-sm">{{ signal.title }}</p>
-                    <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">{{ signal.desc }}</p>
-                  </div>
->>>>>>> 553d6b3 (google translation fixed)
                 </div>
               </div>
             </div>
@@ -532,7 +514,7 @@ const relatedServices = [
         />
 
       </article>
-    </main>
+    </div>
 
     <!-- ── CTA ───────────────────────────────────────────────────────────── -->
     <CTASection
