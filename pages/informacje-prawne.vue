@@ -5,7 +5,7 @@
     <section class="bg-primary text-on-primary">
       <div class="max-w-3xl mx-auto px-gutter py-14 md:py-20 text-center">
         <div class="inline-flex w-14 h-14 rounded-2xl bg-white/10 items-center justify-center mb-5">
-          <span class="material-symbols-outlined text-[1.9rem]">corporate_fare</span>
+          <span translate="no" class="material-symbols-outlined text-[1.9rem]">corporate_fare</span>
         </div>
         <h1 class="font-display text-3xl md:text-4xl font-black mb-3">Informacje prawne</h1>
         <p class="text-on-primary/70 max-w-lg mx-auto leading-relaxed">
@@ -39,19 +39,19 @@
         <p class="legal-p">Zgodnie z art. 5 ust. 1 Ustawy o świadczeniu usług drogą elektroniczną podajemy dane kontaktowe umożliwiające bezpośredni kontakt z operatorem:</p>
         <div class="legal-card flex flex-col gap-3">
           <a href="mailto:team@evolatec.pl" class="inline-flex items-center gap-3 text-sm text-on-surface-variant hover:text-primary transition-colors">
-            <span class="material-symbols-outlined text-primary text-base">mail</span>
+            <span translate="no" class="material-symbols-outlined text-primary text-base">mail</span>
             <span><strong class="text-on-surface">E-mail:</strong> team@evolatec.pl</span>
           </a>
           <a href="tel:+48789711631" class="inline-flex items-center gap-3 text-sm text-on-surface-variant hover:text-primary transition-colors">
-            <span class="material-symbols-outlined text-primary text-base">phone</span>
+            <span translate="no" class="material-symbols-outlined text-primary text-base">phone</span>
             <span><strong class="text-on-surface">Telefon:</strong> +48 789 711 631</span>
           </a>
           <a href="https://share.google/5wP6pXAHrJEr07jXl" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 text-sm text-on-surface-variant hover:text-primary transition-colors">
-            <span class="material-symbols-outlined text-primary text-base">location_on</span>
+            <span translate="no" class="material-symbols-outlined text-primary text-base">location_on</span>
             <span><strong class="text-on-surface">Google Business:</strong> Profil firmy EvolaTec</span>
           </a>
           <div class="inline-flex items-center gap-3 text-sm text-on-surface-variant">
-            <span class="material-symbols-outlined text-primary text-base">schedule</span>
+            <span translate="no" class="material-symbols-outlined text-primary text-base">schedule</span>
             <span><strong class="text-on-surface">Czas odpowiedzi:</strong> do 2 dni roboczych</span>
           </div>
         </div>
@@ -80,7 +80,7 @@
         <h2 class="legal-h2"><span class="legal-num">6</span>Platforma ODR — rozwiązywanie sporów online</h2>
         <p class="legal-p">Zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 524/2013 w sprawie internetowego systemu rozstrzygania sporów konsumenckich, informujemy, że Komisja Europejska udostępnia platformę internetowego rozstrzygania sporów (ODR) dostępną pod adresem:</p>
         <div class="legal-card flex items-center gap-3">
-          <span class="material-symbols-outlined text-primary text-2xl shrink-0">balance</span>
+          <span translate="no" class="material-symbols-outlined text-primary text-2xl shrink-0">balance</span>
           <div>
             <p class="font-bold text-on-surface text-sm">Platforma ODR</p>
             <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener" class="legal-a text-sm">ec.europa.eu/consumers/odr</a>

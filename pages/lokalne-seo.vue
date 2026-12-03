@@ -349,7 +349,7 @@ const relatedServices = [
               <div class="flex flex-col gap-4" data-reveal="right">
                 <div v-for="stat in localStatsCards" :key="stat.text" class="bg-white rounded-2xl p-6 border border-outline-variant/30 shadow-sm flex flex-col items-center text-center gap-3">
                   <div class="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
-                    <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">{{ stat.icon }}</span>
+                    <span translate="no" class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">{{ stat.icon }}</span>
                   </div>
                   <div>
                     <p class="font-black text-on-surface text-lg leading-tight">{{ stat.value }}</p>
@@ -364,6 +364,7 @@ const relatedServices = [
         <!-- ── Co obejmuje usługa pozycjonowania lokalnego ────────────────── -->
         <section aria-labelledby="section-co-obejmuje-lokalne" class="py-section-padding bg-surface-container-low">
           <div class="max-w-container-max mx-auto px-gutter">
+<<<<<<< HEAD
             <div data-reveal="left" class="mb-10">
               <h2 id="section-co-obejmuje-lokalne" class="font-display text-3xl sm:text-4xl font-black text-on-surface leading-tight mb-6">
                 Co obejmuje usługa pozycjonowania lokalnego
@@ -376,6 +377,22 @@ const relatedServices = [
                 <div>
                   <p class="font-semibold text-on-surface text-sm">{{ item.title }}</p>
                   <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">{{ item.desc }}</p>
+=======
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+              <div data-reveal="left">
+                <h2 id="section-co-obejmuje-lokalne" class="font-display text-3xl sm:text-4xl font-black text-on-surface leading-tight mb-6">
+                  Co obejmuje usługa pozycjonowania lokalnego
+                </h2>
+                <p class="text-on-surface-variant leading-relaxed">Lokalne pozycjonowanie to nie tylko wizytówka Google Maps. To skoordynowany zestaw działań, który obejmuje każdy punkt styku między firmą a lokalnym wyszukiwaniem:</p>
+              </div>
+              <div class="space-y-4" data-reveal="right">
+                <div v-for="item in localSeoScope" :key="item.title" class="bg-white rounded-xl p-5 border border-outline-variant/20 flex items-start gap-4">
+                  <span translate="no" class="material-symbols-outlined text-primary text-lg flex-shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-semibold text-on-surface text-sm">{{ item.title }}</p>
+                    <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">{{ item.desc }}</p>
+                  </div>
+>>>>>>> 553d6b3 (google translation fixed)
                 </div>
               </div>
             </div>
@@ -395,7 +412,7 @@ const relatedServices = [
                 :key="card.value"
                 class="glass-card border border-black/10 p-10 text-center rounded-xl hover:shadow-lg transition-all duration-300 hover:scale-105 group"
               >
-                <span class="material-symbols-outlined text-[3.5rem] mb-4 text-primary group-hover:scale-110 transition-transform duration-300">{{ card.icon }}</span>
+                <span translate="no" class="material-symbols-outlined text-[3.5rem] mb-4 text-primary group-hover:scale-110 transition-transform duration-300">{{ card.icon }}</span>
                 <div class="font-display text-[2rem] font-black text-primary mb-3">{{ card.value }}</div>
                 <p class="font-body-md text-on-surface-variant">{{ card.text }}</p>
               </div>

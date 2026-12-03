@@ -529,7 +529,7 @@ const fullServiceCategories = [
             <div class="grid lg:grid-cols-2 gap-stack-lg items-start">
               <div data-reveal="left">
                 <span class="inline-flex items-center gap-2 rounded-full bg-primary/8 border border-primary/15 px-4 py-2 text-sm font-medium text-primary mb-6">
-                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">info</span>
+                  <span translate="no" class="material-symbols-outlined text-[18px]" aria-hidden="true">info</span>
                   O EvolaTec
                 </span>
                 <h2 id="section-about" class="font-display text-3xl sm:text-4xl font-black text-on-surface leading-tight mb-6">
@@ -554,7 +554,7 @@ const fullServiceCategories = [
                   class="bg-white rounded-2xl p-6 border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-primary/20 transition-all duration-300"
                 >
                   <div class="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
-                    <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">{{ card.icon }}</span>
+                    <span translate="no" class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">{{ card.icon }}</span>
                   </div>
                   <h3 class="font-display font-bold text-on-surface mb-2 leading-tight">{{ card.title }}</h3>
                   <p class="text-sm text-on-surface-variant leading-relaxed">{{ card.description }}</p>
@@ -572,7 +572,7 @@ const fullServiceCategories = [
             <div class="grid lg:grid-cols-[1.15fr_1fr] gap-stack-lg items-center">
               <div data-reveal="left">
                 <span class="inline-flex items-center gap-2 rounded-full bg-primary/8 border border-primary/15 px-4 py-2 text-sm font-medium text-primary mb-6">
-                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">stars</span>
+                  <span translate="no" class="material-symbols-outlined text-[18px]" aria-hidden="true">stars</span>
                   Dlaczego EvolaTec?
                 </span>
                 <h2 id="section-why" class="font-display text-3xl sm:text-4xl font-black text-on-surface leading-tight mb-6">
@@ -589,7 +589,7 @@ const fullServiceCategories = [
                 <div class="space-y-5">
                   <div v-for="(point, i) in whyUsPoints" :key="i" class="flex gap-4 items-start">
                     <div class="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                      <span class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">{{ point.icon }}</span>
+                      <span translate="no" class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">{{ point.icon }}</span>
                     </div>
                     <div class="flex-1">
                       <h3 class="font-display font-bold text-on-surface mb-1 leading-tight">{{ point.title }}</h3>
@@ -603,7 +603,7 @@ const fullServiceCategories = [
                 <div class="relative aspect-square max-w-md mx-auto">
                   <div class="absolute inset-6 rounded-[2rem] bg-gradient-to-br from-primary/85 via-primary-container to-primary/60 shadow-2xl"></div>
                   <div class="absolute top-0 right-8 w-20 h-20 rounded-2xl bg-white shadow-xl flex items-center justify-center rotate-[8deg]">
-                    <span class="material-symbols-outlined text-primary text-[40px]" aria-hidden="true">code_blocks</span>
+                    <span translate="no" class="material-symbols-outlined text-primary text-[40px]" aria-hidden="true">code_blocks</span>
                   </div>
                   <div class="absolute top-20 left-0 bg-white rounded-2xl p-5 shadow-xl rotate-[-5deg]">
                     <div class="text-[0.65rem] uppercase tracking-widest font-bold text-on-surface-variant mb-3">Tech Stack</div>
@@ -647,7 +647,7 @@ const fullServiceCategories = [
             <div class="grid lg:grid-cols-2 gap-8 md:gap-12 lg:gap-stack-lg items-center">
               <div data-reveal="left">
                 <span class="inline-flex items-center gap-2 rounded-full bg-primary/8 border border-primary/15 px-4 py-2 text-sm font-medium text-primary mb-6">
-                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+                  <span translate="no" class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
                   Generative Engine Optimization
                 </span>
                 <h2 id="section-geo" class="font-display text-3xl sm:text-4xl font-black text-on-surface leading-tight mb-4">
@@ -661,12 +661,12 @@ const fullServiceCategories = [
                 </p>
                 <ul class="space-y-3 mb-8">
                   <li v-for="point in geoPoints" :key="point" class="flex items-center gap-3">
-                    <span class="material-symbols-outlined text-primary text-lg flex-shrink-0" aria-hidden="true">check_circle</span>
+                    <span translate="no" class="material-symbols-outlined text-primary text-lg flex-shrink-0" aria-hidden="true">check_circle</span>
                     <span class="text-sm text-on-surface">{{ point }}</span>
                   </li>
                 </ul>
                 <div class="inline-flex items-center gap-2 text-sm font-semibold text-primary bg-primary/8 border border-primary/15 rounded-xl px-5 py-3">
-                  <span class="material-symbols-outlined text-lg" aria-hidden="true">verified</span>
+                  <span translate="no" class="material-symbols-outlined text-lg" aria-hidden="true">verified</span>
                   GEO optymalizacja w cenie każdego projektu — bez dopłat
                 </div>
               </div>
@@ -687,7 +687,7 @@ const fullServiceCategories = [
                   class="bg-white rounded-xl p-5 border border-outline-variant/20 flex items-start gap-4"
                 >
                   <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
-                    <span class="material-symbols-outlined text-primary text-lg" aria-hidden="true">{{ benefit.icon }}</span>
+                    <span translate="no" class="material-symbols-outlined text-primary text-lg" aria-hidden="true">{{ benefit.icon }}</span>
                   </div>
                   <div>
                     <p class="font-semibold text-on-surface text-sm">{{ benefit.title }}</p>
@@ -795,7 +795,7 @@ const fullServiceCategories = [
 
               <div data-reveal="left">
                 <span class="inline-flex items-center gap-2 rounded-full bg-primary/8 border border-primary/15 px-4 py-2 text-sm font-medium text-primary mb-6">
-                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+                  <span translate="no" class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
                   Bez ukrytych pozycji
                 </span>
                 <h2
@@ -838,7 +838,7 @@ const fullServiceCategories = [
                     class="group flex items-center gap-3 bg-surface-container-lowest rounded-xl border border-outline-variant/30 px-4 py-3.5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200"
                   >
                     <div class="w-9 h-9 rounded-lg bg-primary/10 group-hover:bg-primary/20 flex items-center justify-center flex-shrink-0 transition-colors duration-200">
-                      <span class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">{{ item.icon }}</span>
+                      <span translate="no" class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">{{ item.icon }}</span>
                     </div>
                     <span class="text-sm font-semibold text-on-surface leading-snug">{{ item.label }}</span>
                   </div>
@@ -881,7 +881,7 @@ const fullServiceCategories = [
                 class="group bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6 hover:bg-white/18 hover:-translate-y-1 transition-all duration-300"
               >
                 <div class="w-12 h-12 rounded-2xl bg-white/15 flex items-center justify-center mb-5 group-hover:bg-white/25 transition-colors duration-300">
-                  <span class="material-symbols-outlined text-on-primary text-[22px]" aria-hidden="true">{{ usp.icon }}</span>
+                  <span translate="no" class="material-symbols-outlined text-on-primary text-[22px]" aria-hidden="true">{{ usp.icon }}</span>
                 </div>
                 <h3 class="font-bold text-on-primary text-base leading-snug mb-3">{{ usp.title }}</h3>
                 <p class="text-sm text-on-primary/70 leading-relaxed">{{ usp.description }}</p>
@@ -946,21 +946,21 @@ const fullServiceCategories = [
                   </tr>
                   <tr class="border-b border-outline-variant/20 bg-surface-container-low/40">
                     <td class="p-4 font-semibold text-on-surface">CMS — edycja treści</td>
-                    <td class="p-4 text-center"><span class="material-symbols-outlined text-outline text-lg" aria-label="nie">remove</span></td>
-                    <td class="p-4 text-center bg-primary/5"><span class="material-symbols-outlined text-emerald-500 text-lg" aria-label="tak">check_circle</span></td>
-                    <td class="p-4 text-center"><span class="material-symbols-outlined text-emerald-500 text-lg" aria-label="tak">check_circle</span></td>
+                    <td class="p-4 text-center"><span translate="no" class="material-symbols-outlined text-outline text-lg" aria-label="nie">remove</span></td>
+                    <td class="p-4 text-center bg-primary/5"><span translate="no" class="material-symbols-outlined text-emerald-500 text-lg" aria-label="tak">check_circle</span></td>
+                    <td class="p-4 text-center"><span translate="no" class="material-symbols-outlined text-emerald-500 text-lg" aria-label="tak">check_circle</span></td>
                   </tr>
                   <tr class="border-b border-outline-variant/20 bg-white">
                     <td class="p-4 font-semibold text-on-surface">Blog / aktualności</td>
-                    <td class="p-4 text-center"><span class="material-symbols-outlined text-outline text-lg" aria-label="nie">remove</span></td>
-                    <td class="p-4 text-center bg-primary/5"><span class="material-symbols-outlined text-emerald-500 text-lg" aria-label="tak">check_circle</span></td>
-                    <td class="p-4 text-center"><span class="material-symbols-outlined text-emerald-500 text-lg" aria-label="tak">check_circle</span></td>
+                    <td class="p-4 text-center"><span translate="no" class="material-symbols-outlined text-outline text-lg" aria-label="nie">remove</span></td>
+                    <td class="p-4 text-center bg-primary/5"><span translate="no" class="material-symbols-outlined text-emerald-500 text-lg" aria-label="tak">check_circle</span></td>
+                    <td class="p-4 text-center"><span translate="no" class="material-symbols-outlined text-emerald-500 text-lg" aria-label="tak">check_circle</span></td>
                   </tr>
                   <tr class="border-b border-outline-variant/20 bg-surface-container-low/40">
                     <td class="p-4 font-semibold text-on-surface">Koszyk i płatności</td>
-                    <td class="p-4 text-center"><span class="material-symbols-outlined text-outline text-lg" aria-label="nie">remove</span></td>
-                    <td class="p-4 text-center bg-primary/5"><span class="material-symbols-outlined text-outline text-lg" aria-label="nie">remove</span></td>
-                    <td class="p-4 text-center"><span class="material-symbols-outlined text-emerald-500 text-lg" aria-label="tak">check_circle</span></td>
+                    <td class="p-4 text-center"><span translate="no" class="material-symbols-outlined text-outline text-lg" aria-label="nie">remove</span></td>
+                    <td class="p-4 text-center bg-primary/5"><span translate="no" class="material-symbols-outlined text-outline text-lg" aria-label="nie">remove</span></td>
+                    <td class="p-4 text-center"><span translate="no" class="material-symbols-outlined text-emerald-500 text-lg" aria-label="tak">check_circle</span></td>
                   </tr>
                   <tr class="bg-white">
                     <td class="p-4 font-semibold text-on-surface">Najlepiej dla</td>
@@ -1016,7 +1016,7 @@ const fullServiceCategories = [
               <!-- Left copy + services -->
               <div data-reveal="left">
                 <span class="inline-flex items-center gap-2 rounded-full bg-white/15 border border-white/25 px-4 py-2 text-sm font-medium text-on-primary mb-6">
-                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">trending_up</span>
+                  <span translate="no" class="material-symbols-outlined text-[16px]" aria-hidden="true">trending_up</span>
                   Pozycjonowanie SEO i GEO
                 </span>
                 <h2
@@ -1054,6 +1054,7 @@ const fullServiceCategories = [
                 </NuxtLink>
               </div>
 
+<<<<<<< HEAD
               <!-- Right: image -->
               <div class="relative flex items-center justify-center" data-reveal="right">
                 <div class="relative w-full">
@@ -1067,6 +1068,24 @@ const fullServiceCategories = [
                     loading="lazy"
                   />
                 </div>
+=======
+              <!-- Right: SEO services grid -->
+              <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3 gap-3" data-reveal="right">
+                <NuxtLink
+                  v-for="svc in seoServices"
+                  :key="svc.title"
+                  :to="svc.href"
+                  class="group flex flex-col gap-3 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-primary/40 rounded-xl p-4 transition-all duration-200 hover:-translate-y-0.5"
+                >
+                  <div class="w-9 h-9 rounded-lg bg-dark-inverse group-hover:bg-primary/35 flex items-center justify-center transition-colors duration-200">
+                    <span translate="no" class="material-symbols-outlined text-white text-[18px]" aria-hidden="true">{{ svc.icon }}</span>
+                  </div>
+                  <div>
+                    <p class="text-sm font-bold text-white leading-snug mb-1">{{ svc.title }}</p>
+                    <p class="text-xs text-white/50 leading-snug">{{ svc.desc }}</p>
+                  </div>
+                </NuxtLink>
+>>>>>>> 553d6b3 (google translation fixed)
               </div>
 
             </div>
@@ -1103,7 +1122,7 @@ const fullServiceCategories = [
                 <div class="min-w-0 flex-1">
                   <p class="font-bold text-on-surface text-base leading-tight">{{ item.service }}</p>
                   <p class="text-on-surface-variant text-xs mt-1 flex items-center gap-1">
-                    <span class="material-symbols-outlined text-sm" aria-hidden="true">schedule</span>
+                    <span translate="no" class="material-symbols-outlined text-sm" aria-hidden="true">schedule</span>
                     {{ item.delivery }}
                   </p>
                 </div>
