@@ -1,9 +1,12 @@
 import type { RouterConfig } from '@nuxt/schema'
+import { START_LOCATION } from 'vue-router'
 
 export default <RouterConfig>{
-  scrollBehavior(to, _from, savedPosition) {
+  scrollBehavior(to, from, savedPosition) {
     if (savedPosition) return savedPosition
     if (to.hash) return { el: to.hash, behavior: 'smooth' }
+    // The browser may already have scrolled the server-rendered page before hydration.
+    if (from === START_LOCATION) return false
     return { top: 0 }
   },
 }
