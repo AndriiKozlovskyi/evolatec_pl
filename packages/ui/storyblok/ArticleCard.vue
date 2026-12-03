@@ -5,7 +5,7 @@
     class="group flex flex-col w-full h-full overflow-hidden text-left no-underline bg-white rounded-2xl border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
   >
     <!-- Image -->
-    <div class="relative overflow-hidden rounded-t-2xl aspect-[16/9]">
+    <div v-if="article.image?.filename" class="relative overflow-hidden rounded-t-2xl aspect-[16/9]">
       <img
         :src="`${article.image.filename}/m/640x360/`"
         :alt="article.image?.alt || article.title"

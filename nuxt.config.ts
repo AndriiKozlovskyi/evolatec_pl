@@ -1,3 +1,16 @@
+import { writeSitemaps } from './scripts/write-sitemaps'
+import type { NuxtPage } from '@nuxt/schema'
+
+const staticRoutes = new Set<string>()
+
+function collectStaticRoutes(pages: NuxtPage[], parent = '') {
+  for (const page of pages) {
+    const path = page.path.startsWith('/') ? page.path : `${parent}/${page.path}`
+    if (!path.includes(':')) staticRoutes.add(path.replace(/\/$/, '') || '/')
+    if (page.children) collectStaticRoutes(page.children, path.replace(/\/$/, ''))
+  }
+}
+
 export default defineNuxtConfig({
   extends: ['./packages/ui'],
 
@@ -74,6 +87,22 @@ export default defineNuxtConfig({
       failOnError: false,
     },
   },
+  hooks: {
+    'pages:resolved'(pages) {
+      staticRoutes.clear()
+      collectStaticRoutes(pages)
+    },
+    'nitro:init'(nitro) {
+      nitro.hooks.hook('prerender:routes', (routes) => {
+        for (const route of staticRoutes) {
+          if (nitro.options.routeRules[route]?.prerender !== false) routes.add(route)
+        }
+      })
+      nitro.hooks.hook('prerender:done', ({ prerenderedRoutes }) =>
+        writeSitemaps(nitro.options.output.publicDir, prerenderedRoutes),
+      )
+    },
+  },
 
   components: {
     dirs: [
@@ -97,13 +126,9 @@ export default defineNuxtConfig({
 
         {
           rel: 'icon',
-          type: 'image/webp',
-          href: '/logo.webp?v=1',
-        },
-
-        {
-          rel: 'shortcut icon',
-          href: '/logo.webp?v=1',
+          type: 'image/x-icon',
+          href: '/favicon.ico',
+          sizes: '16x16 32x32 48x48',
         },
 
         {

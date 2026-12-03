@@ -151,7 +151,7 @@ const mainSchema = {
 
 useHead({
   htmlAttrs: { lang: 'pl' },
-  link: [{ rel: 'canonical', href: 'https://evolatec.pl' }],
+  link: [{ rel: 'canonical', href: 'https://evolatec.pl/' }],
   script: [{ type: 'application/ld+json', innerHTML: JSON.stringify(mainSchema) }],
 })
 

@@ -4,11 +4,11 @@
     <!-- Back link -->
     <div class="max-w-3xl mx-auto px-gutter pt-6">
       <a
-        :href="isEnglish ? '/en/blog' : '/blog'"
+        href="/blog"
         class="inline-flex items-center gap-1.5 text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors duration-200"
       >
         <span translate="no" class="material-symbols-outlined text-[18px] leading-none">arrow_back</span>
-        {{ isEnglish ? 'All articles' : 'Alle Artikel' }}
+        Wszystkie artykuły
       </a>
     </div>
 
@@ -50,7 +50,7 @@
             <span translate="no" class="material-symbols-outlined text-sm text-primary">person</span>
           </div>
           <span class="text-sm text-on-surface-variant">
-            By <strong class="text-on-surface font-semibold">{{ blok.author }}</strong>
+            Autor: <strong class="text-on-surface font-semibold">{{ blok.author }}</strong>
           </span>
         </div>
         <div v-if="publishedDate" class="flex items-center gap-1.5 text-sm text-on-surface-variant">
@@ -59,7 +59,7 @@
         </div>
         <div class="flex items-center gap-1.5 text-sm text-on-surface-variant">
           <span translate="no" class="material-symbols-outlined text-[16px] leading-none">schedule</span>
-          {{ readTime }} {{ isEnglish ? 'min read' : 'Min. Lesezeit' }}
+          {{ readTime }} min czytania
         </div>
       </div>
 
@@ -72,7 +72,7 @@
     <section v-if="moreArticles.length" class="mt-16 pt-12 border-t border-outline-variant/20 bg-surface-container-low">
       <div class="max-w-container-max mx-auto px-gutter py-section-padding">
         <h2 class="font-display text-2xl sm:text-3xl font-black text-on-surface tracking-tight mb-8">
-          {{ isEnglish ? 'More articles' : 'Weitere Artikel' }}
+          Więcej artykułów
         </h2>
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           <ArticleCard
@@ -87,24 +87,25 @@
 
     <!-- CTA -->
     <CTASection
-      :title="isEnglish ? 'Ready to grow your business?' : 'Bereit für Ihr nächstes Projekt?'"
-      :description="isEnglish ? 'Let\'s build a website that works for your business — fast, SEO-ready and conversion-focused.' : 'Wir entwickeln moderne Websites, die Kunden gewinnen und Ihr Unternehmen wachsen lassen.'"
-      :primary-cta="isEnglish ? 'Get a free quote' : 'Kostenloses Angebot'"
-      :secondary-cta="isEnglish ? 'View pricing' : 'Preise ansehen'"
+      title="Zacznij projekt"
+      description="Gotowy na profesjonalną stronę lub lepszą widoczność w Google?"
+      primary-cta="Uzyskaj bezpłatną wycenę"
+      secondary-cta="Zobacz ceny"
+      primary-href="/kontakt"
+      secondary-href="/kalkulator-kosztow"
     />
 
   </article>
 </template>
 
 <script setup>
-const { isEnglish, hreflangLinks } = useLanguageSwitcher()
 const props = defineProps({ blok: Object })
 const route = useRoute()
 
-const canonicalUrl = computed(() => `https://evolatec.de${route.path}`)
+const canonicalUrl = computed(() => `https://evolatec.pl${route.path.replace(/\/$/, '')}`)
 const ogImage = computed(() => {
   const f = props.blok?.image?.filename
-  return f ? `${f}/m/1200x630/` : 'https://evolatec.de/og-default.jpg'
+  return f ? `${f}/m/1200x630/` : 'https://evolatec.pl/logo.webp'
 })
 
 useHead(() => ({
@@ -120,6 +121,7 @@ useHead(() => ({
     { property: 'og:url', content: canonicalUrl.value },
     { property: 'og:site_name', content: 'EvolaTec' },
     { property: 'article:published_time', content: props.blok?._publishedAt ?? '' },
+    { property: 'article:modified_time', content: props.blok?._modifiedAt ?? '' },
     { property: 'article:author', content: props.blok?.author ?? 'EvolaTec' },
     { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:title', content: props.blok?.title ?? 'EvolaTec Blog' },
@@ -128,7 +130,6 @@ useHead(() => ({
   ],
   link: [
     { rel: 'canonical', href: canonicalUrl.value },
-    ...hreflangLinks.value,
   ],
   script: [{
     type: 'application/ld+json',
@@ -142,9 +143,10 @@ useHead(() => ({
       publisher: {
         '@type': 'Organization',
         name: 'EvolaTec',
-        logo: { '@type': 'ImageObject', url: 'https://evolatec.de/logo.webp' },
+        logo: { '@type': 'ImageObject', url: 'https://evolatec.pl/logo.webp' },
       },
       datePublished: props.blok?._publishedAt ?? '',
+      dateModified: props.blok?._modifiedAt || undefined,
       url: canonicalUrl.value,
       mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl.value },
     }),
@@ -153,7 +155,7 @@ useHead(() => ({
 
 const publishedDate = computed(() => {
   if (!props.blok?._publishedAt) return null
-  return new Intl.DateTimeFormat(isEnglish.value ? 'en-GB' : 'de-DE', {
+  return new Intl.DateTimeFormat('pl-PL', {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
@@ -173,8 +175,9 @@ const { data: allArticles } = await useAsyncData(`more-${currentSlug.value}`, as
   try {
     const { data } = await useStoryblokApi().get('cdn/stories', {
       version: route.query._storyblok ? 'draft' : 'published',
-      starts_with: 'blog',
+      starts_with: 'blog/',
       is_startpage: false,
+      filter_query: { component: { in: 'article' } },
       per_page: 4,
     })
     return data?.stories ?? []

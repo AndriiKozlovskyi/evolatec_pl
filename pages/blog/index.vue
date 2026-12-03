@@ -38,6 +38,8 @@
       description="Gotowy na profesjonalną stronę lub lepszą widoczność w Google?"
       primary-cta="Uzyskaj bezpłatną wycenę"
       secondary-cta="Zobacz ceny"
+      primary-href="/kontakt"
+      secondary-href="/kalkulator-kosztow"
     />
   </div>
 </template>
@@ -78,17 +80,18 @@ useHead({
   }],
 })
 
-const articles = ref<any[]>([])
 const storyblokApi = useStoryblokApi()
-
-try {
-  const { data } = await storyblokApi.get('cdn/stories', {
-    version: useRoute().query._storyblok ? 'draft' : 'published',
-    starts_with: 'blog',
+const version = useRoute().query._storyblok ? 'draft' : 'published'
+const { data: articles, error } = await useAsyncData(`blog-articles:${version}`, async () => {
+  const stories = await storyblokApi.getAll('cdn/stories', {
+    version,
+    starts_with: 'blog/',
     is_startpage: false,
+    filter_query: { component: { in: 'article' } },
   })
-  articles.value = data?.stories ?? []
-} catch {
-  articles.value = []
-}
+  return stories.filter(story => story.full_slug.startsWith('blog/'))
+}, { default: () => [] })
+
+if (error.value) throw createError({ statusCode: 502, cause: error.value })
+if (version === 'published') prerenderRoutes(articles.value.map(article => `/${article.full_slug}`))
 </script>
